@@ -1,0 +1,6 @@
+{
+  "name": "PSS Trust Portal",
+  "description": "Student management portal for PSS Trust NGO",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": []
+}
